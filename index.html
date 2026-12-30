@@ -38,6 +38,8 @@ a:hover {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
 }
 
 .site-title {
@@ -49,6 +51,7 @@ a:hover {
   font-size: 0.9rem;
   display: flex;
   gap: 16px;
+  flex-wrap: wrap;
 }
 
 .site-nav a {
@@ -100,61 +103,61 @@ a:hover {
   text-shadow: 0 0 6px rgba(255,255,255,0.85);
 }
 
-.hero-notice{
-  margin-top:24px;
-  padding:14px 18px;
-  background:rgba(255,255,255,0.15);
-  border-radius:10px;
-  font-size:0.85rem;
-  line-height:1.8;
+.hero-notice {
+  margin-top: 24px;
+  padding: 14px 18px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 10px;
+  font-size: 0.85rem;
+  line-height: 1.8;
 }
 
 /* 更新履歴 */
-.hero-update{
-  margin-top:12px;
-  padding:14px 18px;
-  background:#fff3cd;
-  border-left:6px solid #f59e0b;
-  border-radius:10px;
-  color:#5b3b00;
-  font-size:0.95rem;
-  line-height:1.8;
+.hero-update {
+  margin-top: 12px;
+  padding: 14px 18px;
+  background: #fff3cd;
+  border-left: 6px solid #f59e0b;
+  border-radius: 10px;
+  color: #5b3b00;
+  font-size: 0.95rem;
+  line-height: 1.8;
 }
 
-.hero-update strong{
-  color:#7c2d12;
+.hero-update strong {
+  color: #7c2d12;
 }
 
-.update-history{
-  max-height:160px;
-  overflow-y:auto;
-  margin-top:10px;
-  padding-right:8px;
+.update-history {
+  max-height: 160px;
+  overflow-y: auto;
+  margin-top: 10px;
+  padding-right: 8px;
 }
 
-.update-item{
-  margin-bottom:10px;
-  padding-bottom:8px;
-  border-bottom:1px solid rgba(0,0,0,0.15);
+.update-item {
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(0,0,0,0.15);
 }
 
-.update-item:last-child{
-  border-bottom:none;
+.update-item:last-child {
+  border-bottom: none;
 }
 
 /* スクロールバー */
-.update-history::-webkit-scrollbar{
-  width:6px;
+.update-history::-webkit-scrollbar {
+  width: 6px;
 }
 
-.update-history::-webkit-scrollbar-track{
-  background:#f6df92;
-  border-radius:10px;
+.update-history::-webkit-scrollbar-track {
+  background: #f6df92;
+  border-radius: 10px;
 }
 
-.update-history::-webkit-scrollbar-thumb{
-  background:#d97706;
-  border-radius:10px;
+.update-history::-webkit-scrollbar-thumb {
+  background: #d97706;
+  border-radius: 10px;
 }
 
 /* ACPportal */
@@ -306,6 +309,7 @@ a:hover {
   background: #0b3c6f;
   color: #fff;
   font-size: 0.85rem;
+  margin-top: auto;
 }
 
 /* ACP */
@@ -374,6 +378,11 @@ a:hover {
     gap: 6px;
   }
 
+  .site-nav {
+    gap: 10px 14px;
+    font-size: 0.85rem;
+  }
+
   .panel {
     padding: 20px 16px;
   }
@@ -405,137 +414,147 @@ a:hover {
   <div class="site-header-inner">
     <div class="site-title">フレイルケアプロジェクト</div>
 
-  
-
-<nav class="site-nav">
-  <a href="#about">概要</a>
-  <a href="#structure">構造</a>
-  <a href="#resources">医療者向け資料</a>
-  <a href="#lectures">講演資料</a>
-  <a href="#acpportal">ACP Portal</a>
-  <a href="#contact">お問い合わせ</a>
-</nav>
+    <nav class="site-nav">
+      <a href="#about">概要</a>
+      <a href="#structure">構造</a>
+      <a href="#resources">医療者向け資料</a>
+      <a href="#lectures">講演資料</a>
+      <a href="#acpportal">ACP Portal</a>
+      <a href="#contact">お問い合わせ</a>
+    </nav>
 
     <div style="font-size:0.8rem; color:#dfe9f5;">
-  最終更新：2026.11.4
-</div>
-  
+      最終更新：2026.12.30
+    </div>
   </div>
 </header>
 
 <section class="hero">
   <div class="hero-inner">
     <div class="hero-title">小樽の生活を守るプロジェクト</div>
+
     <div class="hero-subtitle">
       生活破綻を防ぎ、その人らしい生活を守るためのプロジェクトです。
     </div>
+
     <div class="hero-tagline">
       医療・介護・福祉・地域全体が連携し、<br>
       誰もが役割と責任を持ちながら<br>
       最後まで生ききることのできる社会を目指しています。
     </div>
+
     <p class="hero-notice">
-  本サイトの内容には、現状を正しく理解するための目安となる数値や、
-  構造的課題に踏み込んだ記述が含まれます。<br>
-  資料の転載・改変・再配布は認めていません。<br>
-  小樽から「生活を守る文化」を育てていくための社会的啓発として公開しています。
-</p>
-<div class="hero-notice hero-update">
-  <strong>更新履歴</strong>
+      本サイトの内容には、現状を正しく理解するための目安となる数値や、
+      構造的課題に踏み込んだ記述が含まれます。<br>
+      資料の転載・改変・再配布は認めていません。<br>
+      小樽から「生活を守る文化」を育てていくための社会的啓発として公開しています。
+    </p>
 
-  <div class="update-history">
+    <div class="hero-notice hero-update">
+      <strong>更新履歴</strong>
 
-    <div class="update-item">
-      <strong>2026.11.4</strong><br>
-      ・第54回日本救急医学会総会シンポジウム演題<br>
-      　『2040年問題を先取りする小樽で顕在化する生活破綻型救急と「生活を守る医療」の重要性』を公開しました<br>
-      ・『お問い合わせ』を追加しました<br>
-      　Instagramを公開しましたので、ご意見ご要望などございましたら、DMお願いします
-    </div>   
-    <div class="update-item">
-      <strong>2026.10.16</strong><br>
-      ・『退院後地域包括ケア連携事業』を公開しました
+      <div class="update-history">
+
+        <div class="update-item">
+          <strong>2026.12.30</strong><br>
+          ・講演資料『健康と暮らしを考える ～今ある暮らしをこれからも～』を公開しました。<br>
+          　2026年11月末・12月初旬の講演内容を統合した資料です。
+        </div>
+
+        <div class="update-item">
+          <strong>2026.11.4</strong><br>
+          ・第54回日本救急医学会総会シンポジウム演題<br>
+          　『2040年問題を先取りする小樽で顕在化する生活破綻型救急と「生活を守る医療」の重要性』を公開しました<br>
+          ・『お問い合わせ』を追加しました<br>
+          　Instagramを公開しましたので、ご意見ご要望などございましたら、DMお願いします
+        </div>
+
+        <div class="update-item">
+          <strong>2026.10.16</strong><br>
+          ・『退院後地域包括ケア連携事業』を公開しました
+        </div>
+
+        <div class="update-item">
+          <strong>2026.10.15</strong><br>
+          ・『かかりつけ医の役割』を公開しました
+        </div>
+
+        <div class="update-item">
+          <strong>2026.10.14</strong><br>
+          ・『サイトリニューアル』<br>
+          ・『フレイルとは』を公開しました
+        </div>
+
+      </div>
     </div>
-
-    <div class="update-item">
-      <strong>2026.10.15</strong><br>
-      ・『かかりつけ医の役割』を公開しました
-    </div>
-
-    <div class="update-item">
-      <strong>2026.10.14</strong><br>
-      ・『サイトリニューアル』<br>
-      ・『フレイルとは』を公開しました
-    </div>
-
   </div>
-</div>
-</div>
 </section>
 
 <section id="about" class="section">
-  
+
   <h2>プロジェクトの概要</h2>
 
-<p class="section-lead">
-  小樽では急速な高齢化が進み、多くの課題が救急医療の現場に集まっています。
-</p>
-
-<p class="section-lead">
-  しかし、その背景には病気だけではなく、生活が続けられなくなる「生活破綻」が存在しています。
-</p>
-
-<p class="section-lead">
-  通院できない。<br>
-  薬が管理できない。<br>
-  食事が作れない。<br>
-  買い物へ行けない。<br>
-  社会とのつながりを失う。
-</p>
-
-<p class="section-lead">
-  こうした生活上の問題が積み重なった結果として、救急搬送や入院が繰り返され、
-  医療費や介護費の増大につながっています。
-</p>
-
-<p class="section-lead">
-  フレイルケアプロジェクトは、生活破綻を地域課題として捉え、
-  その上流にあるフレイルへの理解と介入を通じて、
-  小樽の生活を守ることを目的としています。
-</p>
-
-<div class="panel">
-  <h3>このプロジェクトが目指していること</h3>
-  <ul class="panel-list">
-    <li>生活破綻を地域課題として理解する</li>
-    <li>フレイルを生活破綻の前駆状態として捉える</li>
-    <li>医療・介護・福祉・地域が連携して生活を支える</li>
-    <li>事後処理型の医療から、生活を守る医療への転換を目指す</li>
-    <li>一人ひとりが役割と責任を持ちながら生活を続けられる社会をつくる</li>
-    <li>Social Inclusionを実現する</li>
-    <li>生活を続けるためのACP文化を育てる</li>
-  </ul>
-</div>
-
- <div class="panel">
-  <h3>事後処理型の現状について詳しく知る</h3>
-
-  <p>
-    小樽では、生活破綻が救急医療へ集中することで、
-    医療・介護の負担が増大する事後処理型の構造が生じています。
+  <p class="section-lead">
+    小樽では急速な高齢化が進み、多くの課題が救急医療の現場に集まっています。
   </p>
 
-  <p>
-    その背景や構造については、以下の資料で詳しく解説しています。
+  <p class="section-lead">
+    しかし、その背景には病気だけではなく、生活が続けられなくなる「生活破綻」が存在しています。
   </p>
 
-  <p>
-    <a href="小樽とACP.html"><strong>小樽とACP</strong></a>、
-    <a href="急性期医療・救急医療を守るために.html"><strong>急性期医療・救急医療を守るために</strong></a>、
-    <a href="Older.html"><strong>かかりつけ医の役割</strong></a>
+  <p class="section-lead">
+    通院できない。<br>
+    薬が管理できない。<br>
+    食事が作れない。<br>
+    買い物へ行けない。<br>
+    社会とのつながりを失う。
   </p>
-</div>
+
+  <p class="section-lead">
+    こうした生活上の問題が積み重なった結果として、救急搬送や入院が繰り返され、
+    医療費や介護費の増大につながっています。
+  </p>
+
+  <p class="section-lead">
+    フレイルケアプロジェクトは、生活破綻を地域課題として捉え、
+    その上流にあるフレイルへの理解と介入を通じて、
+    小樽の生活を守ることを目的としています。
+  </p>
+
+  <div class="panel">
+    <h3>このプロジェクトが目指していること</h3>
+    <ul class="panel-list">
+      <li>生活破綻を地域課題として理解する</li>
+      <li>フレイルを生活破綻の前駆状態として捉える</li>
+      <li>医療・介護・福祉・地域が連携して生活を支える</li>
+      <li>事後処理型の医療から、生活を守る医療への転換を目指す</li>
+      <li>一人ひとりが役割と責任を持ちながら生活を続けられる社会をつくる</li>
+      <li>Social Inclusionを実現する</li>
+      <li>生活を続けるためのACP文化を育てる</li>
+    </ul>
+  </div>
+
+  <div class="panel">
+    <h3>事後処理型の現状について詳しく知る</h3>
+
+    <p>
+      小樽では、生活破綻が救急医療へ集中することで、
+      医療・介護の負担が増大する事後処理型の構造が生じています。
+    </p>
+
+    <p>
+      その背景や構造については、以下の資料で詳しく解説しています。
+    </p>
+
+    <p>
+      <a href="小樽とACP.html"><strong>小樽とACP</strong></a>、
+      <a href="急性期医療・救急医療を守るために.html"><strong>急性期医療・救急医療を守るために</strong></a>、
+      <a href="Older.html"><strong>かかりつけ医の役割</strong></a>
+    </p>
+  </div>
+
 </section>
+
 <section id="structure" class="section">
 
   <h2>プロジェクトの構造</h2>
@@ -570,10 +589,11 @@ a:hover {
   </p>
 
 </section>
+
 <div class="acp-hero-link">
   <a href="https://frailcareteam.github.io/AdvanceCarePlanning/"
      target="_blank"
-     rel="noopener">
+     rel="noopener noreferrer">
     ACPportal はこちら
   </a>
 </div>
@@ -584,79 +604,82 @@ a:hover {
 </div>
 
 <section id="resources" class="section">
+
   <h2>医療者向け資料</h2>
+
   <p class="section-lead">
     小樽フレイルケアプロジェクトに関連する資料・ツール類です。<br>
     現場でのカンファレンスや、多職種連携の場面での活用を想定しています。
   </p>
 
- <div class="resource-grid">
+  <div class="resource-grid">
 
-<div class="resource-card resource-card-new">
-   <span class="new-badge">NEW</span>
-    <h3>退院後地域包括ケア連携事業
-     
-    </h3>
-    <p>
-      入院を契機に顕在化した生活破綻リスクに対し、
-      退院直後から生活再建を支援する地域連携モデルです。
-    </p>
-   <a href="退院後地域包括ケア連携事業.html">開く</a>
-  </div>
+    <div class="resource-card">
+      <h3>退院後地域包括ケア連携事業</h3>
+      <p>
+        入院を契機に顕在化した生活破綻リスクに対し、
+        退院直後から生活再建を支援する地域連携モデルです。
+      </p>
+      <a href="退院後地域包括ケア連携事業.html">開く</a>
+    </div>
 
-  <div class="resource-card">
-    <h3>小樽とACP</h3>
-    <p>
-      小樽の医療構造の変化と、ACP文化の必要性を整理したスライド資料です。
-    </p>
-    <a href="小樽とACP.html">開く</a>
-  </div>
-  <div class="resource-card">
-    <h3>急性期医療・救急医療を守るために</h3>
-    <p>
-      急性期・救急医療が本来の役割を果たすために必要な地域構造と、
-      ACP・Accountabilityの重要性を整理した提言です。
-    </p>
-    <a href="急性期医療・救急医療を守るために.html">開く</a>
-  </div>
+    <div class="resource-card">
+      <h3>小樽とACP</h3>
+      <p>
+        小樽の医療構造の変化と、ACP文化の必要性を整理したスライド資料です。
+      </p>
+      <a href="小樽とACP.html">開く</a>
+    </div>
 
-  <div class="resource-card">
-    <h3>かかりつけ医の役割</h3>
-    <p>
-      ACCCAに基づく、かかりつけ医の本質的役割を整理した資料です。
-    </p>
-    <a href="Older.html">開く</a>
-  </div>
+    <div class="resource-card">
+      <h3>急性期医療・救急医療を守るために</h3>
+      <p>
+        急性期・救急医療が本来の役割を果たすために必要な地域構造と、
+        ACP・Accountabilityの重要性を整理した提言です。
+      </p>
+      <a href="急性期医療・救急医療を守るために.html">開く</a>
+    </div>
 
-  <div class="resource-card">
-    <h3>医療者用ACPシート</h3>
-    <p>
-      医療的価値観や治療方針を、本人・家族と共有するためのシートです。
-    </p>
-    <a href="医療者用.html">開く</a>
-  </div>
+    <div class="resource-card">
+      <h3>かかりつけ医の役割</h3>
+      <p>
+        ACCCAに基づく、かかりつけ医の本質的役割を整理した資料です。
+      </p>
+      <a href="Older.html">開く</a>
+    </div>
 
-  <div class="resource-card">
-    <h3>意思決定支援（倫理カンファ用）</h3>
-    <p>
-      価値観が揺れる場面で、多職種で最善の方針を検討するための枠組みです。
-    </p>
-    <a href="意思決定支援用.html">開く</a>
-  </div>
+    <div class="resource-card">
+      <h3>医療者用ACPシート</h3>
+      <p>
+        医療的価値観や治療方針を、本人・家族と共有するためのシートです。
+      </p>
+      <a href="医療者用.html">開く</a>
+    </div>
 
-<div class="resource-card">
-  <h3>フレイル評価ツール</h3>
-  <p>
-    CGA7、CFS、JAGESなどを参考に、
-    生活破綻リスクを評価するための資料です。
-  </p>
-  準備中
-</div>
+    <div class="resource-card">
+      <h3>意思決定支援（倫理カンファ用）</h3>
+      <p>
+        価値観が揺れる場面で、多職種で最善の方針を検討するための枠組みです。
+      </p>
+      <a href="意思決定支援用.html">開く</a>
+    </div>
+
+    <div class="resource-card">
+      <h3>フレイル評価ツール</h3>
+      <p>
+        CGA7、CFS、JAGESなどを参考に、
+        生活破綻リスクを評価するための資料です。
+      </p>
+      準備中
+    </div>
 
   </div>
 </section>
+
 <section id="lectures" class="section">
+
   <h2>講演資料</h2>
+
   <p class="section-lead">
     小樽フレイルケアプロジェクトに関連する講演会のスライド資料です。
   </p>
@@ -664,96 +687,142 @@ a:hover {
   <div class="resource-grid">
 
     <div class="resource-card">
-      <h3>生活破綻型救急が示す、地域包括ケアが成立しない社会：social inclusion を達成するための前提条件</h3>
-      <p>2026年9月6日共生フェスSocial inclusionシンポジウムで使用したスライド資料です。</p>
+      <h3>
+        生活破綻型救急が示す、地域包括ケアが成立しない社会：
+        social inclusion を達成するための前提条件
+      </h3>
+      <p>
+        2026年9月6日共生フェスSocial inclusionシンポジウムで使用したスライド資料です。
+      </p>
       <a href="地域包括ケアが成立しない社会.html">開く</a>
     </div>
 
     <div class="resource-card">
-      <h3>生活破綻型救急から紐解く、今求められる医療の形：今の社会に足りないものはなにか</h3>
-      <p>2026年9月12日北海道看護協会小樽支部後志支部合同会員懇談会で使用したスライド資料です。</p>
+      <h3>
+        生活破綻型救急から紐解く、今求められる医療の形：
+        今の社会に足りないものはなにか
+      </h3>
+      <p>
+        2026年9月12日北海道看護協会小樽支部後志支部合同会員懇談会で使用したスライド資料です。
+      </p>
       <a href="今求められる医療の形.html">開く</a>
     </div>
 
     <div class="resource-card">
-      <h3>生活破綻型救急から紐解く、真の地域包括ケアについて：救急医療が出口とされない社会を目指して</h3>
-      <p>2026年9月18日第24回小樽病診連携カンファレンスで使用したスライド資料です。</p>
+      <h3>
+        生活破綻型救急から紐解く、真の地域包括ケアについて：
+        救急医療が出口とされない社会を目指して
+      </h3>
+      <p>
+        2026年9月18日第24回小樽病診連携カンファレンスで使用したスライド資料です。
+      </p>
       <a href="真の地域包括ケア.html">開く</a>
-    </div>    
+    </div>
 
     <div class="resource-card">
-      <span class="new-badge">NEW</span>
-      <h3>2040年問題を先取りする小樽で顕在化する生活破綻型救急と「生活を守る医療」の重要性<br>
-      シンポジウム：このままでは日本の救急医療が持たない！救急車有料化議論のその先へ<br>
-      救急医学会総会＠長崎</h3>
-      <p>2026年10月28日第54回日本救急医学会総会のシンポジウムで演者として発表したスライド資料です。</p>
-      
+      <h3>
+        2040年問題を先取りする小樽で顕在化する生活破綻型救急と「生活を守る医療」の重要性<br>
+        シンポジウム：このままでは日本の救急医療が持たない！救急車有料化議論のその先へ<br>
+        救急医学会総会＠長崎
+      </h3>
+      <p>
+        2026年10月28日第54回日本救急医学会総会のシンポジウムで演者として発表したスライド資料です。
+      </p>
       <a href="生活破綻型救急と生活を守る医療の重要性.html">開く</a>
-    </div>    
+    </div>
+
+    <!-- 2026年12月30日追加 -->
+    <div class="resource-card resource-card-new">
+      <span class="new-badge">NEW</span>
+
+      <h3>
+        健康と暮らしを考える<br>
+        ～今ある暮らしをこれからも～
+      </h3>
+
+      <p>
+        2026年11月末・12月初旬の講演内容を統合した資料です。
+        健康とは何か、生活とは何かを出発点に、
+        フレイル、主体性（Agency）、生活破綻について考えます。
+        生活を守るための「予測する・備える・共有する」という考え方を紹介しています。
+      </p>
+      <a href="Health-and-Life-2026.html">開く</a>
+    </div>
   </div>
 </section>
 
 <section id="acpportal" class="section">
- <h2>ACPportal</h2>
+
+  <h2>ACPportal</h2>
+
   <div class="acp-link-panel">
+
     <p>
-    一般の方・ご家族向けの <strong>ACPportal</strong> へのリンクページです。
+      一般の方・ご家族向けの <strong>ACPportal</strong> へのリンクページです。
     </p>
+
     <p>
-    ACPportal では、「自分らしさ」「これからの暮らし」「医療との付き合い方」について、<br>
-    本人や家族が自分のペースで考えられるように構成されています。
+      ACPportal では、「自分らしさ」「これからの暮らし」「医療との付き合い方」について、<br>
+      本人や家族が自分のペースで考えられるように構成されています。
     </p>
-<a href="https://frailcareteam.github.io/AdvanceCarePlanning/"
-   target="_blank"
-   rel="noopener">
-  ACPportal を開く
-</a>
+
+    <a href="https://frailcareteam.github.io/AdvanceCarePlanning/"
+       target="_blank"
+       rel="noopener noreferrer">
+      ACPportal を開く
+    </a>
 
   </div>
 </section>
 
 <section id="contact" class="section">
+
   <h2>お問い合わせ</h2>
 
-  <p><strong>
-    一緒に考えませんか？
-    <br><br>
-
-    小樽フレイルケアプロジェクトでは、
-    生活破綻を予防し、
-    誰もが生活を続けられる社会を目指しています。
-    <br>
-
-    ご意見、ご質問、ご要望、
-    共同研究や活動へのご参加を歓迎します。
-    <br>
-
-    InstagramのDMよりご連絡ください。
-    <br><br>
-
-    済生会小樽病院 内科部長<br>
-    諸原 基貴
-  </strong></p>
   <p>
-<a href="https://www.instagram.com/m.morohara/"
-   target="_blank"
-   rel="noopener noreferrer">
-    <strong>Instagramはこちら</strong>
-  </a>
-</p>
+    <strong>
+      一緒に考えませんか？
+      <br><br>
+
+      小樽フレイルケアプロジェクトでは、
+      生活破綻を予防し、
+      誰もが生活を続けられる社会を目指しています。
+      <br>
+
+      ご意見、ご質問、ご要望、
+      共同研究や活動へのご参加を歓迎します。
+      <br>
+
+      InstagramのDMよりご連絡ください。
+      <br><br>
+
+      済生会小樽病院 内科部長<br>
+      諸原 基貴
+    </strong>
+  </p>
+
+  <p>
+    <a href="https://www.instagram.com/m.morohara/"
+       target="_blank"
+       rel="noopener noreferrer">
+      <strong>Instagramはこちら</strong>
+    </a>
+  </p>
+
 </section>
-</p>
+
 <footer class="site-footer">
   <div class="site-footer-inner">
+
     小樽フレイルケアプロジェクト / FrailCareProject<br>
     本ページは医療・福祉・ケアに関わる専門職向けの情報を含みます。
 
-    <!-- ★ 著作権表記 -->
     <div style="margin-top:10px; font-size:0.75rem; color:#b8c2d0;">
-      © 2026 小樽フレイルケアプロジェクト  
-      本サイトおよび掲載資料（PDF・図表・文章）の無断転載・改変・再配布を禁じます。  
+      © 2026 小樽フレイルケアプロジェクト<br>
+      本サイトおよび掲載資料（PDF・図表・文章）の無断転載・改変・再配布を禁じます。<br>
       引用・利用の際は必ず出典（frailcareteam.github.io）を明記してください。
     </div>
+
   </div>
 </footer>
 
