@@ -6,6 +6,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <style>
+
+/* 基本設定 */
+
+* {
+  box-sizing: border-box;
+}
+
 body {
   font-family: "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
   background-color: #f4f7f9;
@@ -26,6 +33,7 @@ a:hover {
 }
 
 /* ヘッダー */
+
 .site-header {
   background: #0b1f33;
   color: #fff;
@@ -59,6 +67,7 @@ a:hover {
 }
 
 /* ヒーロー */
+
 .hero {
   position: relative;
   width: 100%;
@@ -113,6 +122,7 @@ a:hover {
 }
 
 /* 更新履歴 */
+
 .hero-update {
   margin-top: 12px;
   padding: 14px 18px;
@@ -146,6 +156,7 @@ a:hover {
 }
 
 /* スクロールバー */
+
 .update-history::-webkit-scrollbar {
   width: 6px;
 }
@@ -161,6 +172,7 @@ a:hover {
 }
 
 /* ACPportal */
+
 .acp-hero-link {
   max-width: 1100px;
   margin: 20px auto 30px;
@@ -184,32 +196,81 @@ a:hover {
   background: #ffd1b0;
 }
 
-/* 概念リンク */
+/* 3つの主要テーマ */
+
 .concept-links {
   max-width: 1100px;
   margin: 32px auto 0;
   padding: 0 20px;
-  display: flex;
-  gap: 24px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
 }
 
-.concept-links a {
-  flex: 1;
+.concept-links a,
+.concept-pending {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
   text-align: center;
-  padding: 18px 20px;
+  min-height: 90px;
+  padding: 20px 16px;
   border-radius: 14px;
-  background: #e8f2ff;
-  color: #0b3c6f;
   font-size: 1.05rem;
   font-weight: 700;
   box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  transition: background-color 0.2s, transform 0.2s;
 }
 
 .concept-links a:hover {
-  background: #d6e8ff;
+  text-decoration: none;
+  transform: translateY(-2px);
+}
+
+.concept-links .concept-frailty {
+  background: #e8f7ec;
+  color: #166534;
+  border-left: 5px solid #16a34a;
+}
+
+.concept-links .concept-frailty:hover {
+  background: #d5f0dc;
+}
+
+.concept-links .concept-polypharmacy {
+  background: #fff0e4;
+  color: #9a3412;
+  border-left: 5px solid #ea580c;
+}
+
+.concept-links a.concept-polypharmacy:hover {
+  background: #ffe1cc;
+}
+
+.concept-links .concept-acp {
+  background: #fce8ef;
+  color: #923653;
+  border-left: 5px solid #be5678;
+}
+
+.concept-links .concept-acp:hover {
+  background: #f8d7e3;
+}
+
+.concept-pending {
+  cursor: default;
+}
+
+.concept-pending small {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.75rem;
+  font-weight: 500;
 }
 
 /* セクション */
+
 .section {
   max-width: 1100px;
   margin: 0 auto;
@@ -231,6 +292,7 @@ a:hover {
 }
 
 /* パネル */
+
 .panel {
   background: #fff;
   border-radius: 10px;
@@ -257,6 +319,7 @@ a:hover {
 }
 
 /* NEW */
+
 .new-badge {
   display: inline-block;
   margin-left: 8px;
@@ -274,6 +337,7 @@ a:hover {
 }
 
 /* 資料カード */
+
 .resource-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -313,6 +377,7 @@ a:hover {
 }
 
 /* ACP */
+
 .acp-link-panel {
   background: #e8f2ff;
   border-radius: 10px;
@@ -332,6 +397,7 @@ a:hover {
 }
 
 /* フッター */
+
 .site-footer {
   margin-top: 40px;
   padding: 20px 20px 28px;
@@ -346,7 +412,9 @@ a:hover {
 }
 
 /* タブレット */
+
 @media (max-width: 800px) {
+
   .hero-inner {
     padding: 50px 16px 60px;
   }
@@ -360,13 +428,16 @@ a:hover {
   }
 
   .concept-links {
-    flex-direction: column;
+    grid-template-columns: 1fr;
     gap: 16px;
   }
+
 }
 
-/* スマホ */
+/* スマートフォン */
+
 @media (max-width: 600px) {
+
   body {
     font-size: 1.05rem;
     line-height: 1.95;
@@ -404,7 +475,15 @@ a:hover {
     padding: 22px 16px;
     font-size: 1.05rem;
   }
+
+  .concept-links a,
+  .concept-pending {
+    min-height: 76px;
+    font-size: 1rem;
+  }
+
 }
+
 </style>
 </head>
 
@@ -412,7 +491,10 @@ a:hover {
 
 <header class="site-header">
   <div class="site-header-inner">
-    <div class="site-title">フレイルケアプロジェクト</div>
+
+    <div class="site-title">
+      フレイルケアプロジェクト
+    </div>
 
     <nav class="site-nav">
       <a href="#about">概要</a>
@@ -426,12 +508,17 @@ a:hover {
     <div style="font-size:0.8rem; color:#dfe9f5;">
       最終更新：2026.12.30
     </div>
+
   </div>
 </header>
 
+
 <section class="hero">
   <div class="hero-inner">
-    <div class="hero-title">小樽の生活を守るプロジェクト</div>
+
+    <div class="hero-title">
+      小樽の生活を守るプロジェクト
+    </div>
 
     <div class="hero-subtitle">
       生活破綻を防ぎ、その人らしい生活を守るためのプロジェクトです。
@@ -451,14 +538,18 @@ a:hover {
     </p>
 
     <div class="hero-notice hero-update">
+
       <strong>更新履歴</strong>
 
       <div class="update-history">
-
-        <div class="update-item">
-          <strong>2026.12.30</strong><br>
-          ・講演資料『健康と暮らしを考える ～今ある暮らしをこれからも～』を公開しました。<br>
-          　2026年11月末・12月初旬の講演内容を統合した資料です。
+       <div class="update-item">
+        <strong>2026.12.30</strong><br>
+        ・講演資料『健康と暮らしを考える ～今ある暮らしをこれからも～』を公開しました。<br>
+        ・「フレイルとは」を更新しました。生活と健康（Health and Life）の視点を追加し、生活を守る医療について整理しました。<br>
+        ・「ACPとは」を更新しました。予測・備え・共有を通じて、本人の思いを支える人たちにつなぐACPの考え方を整理しました。<br>
+        ・主要テーマを「フレイル」「Polypharmacy」「ACP」の3項目に整理しました。<br>
+        ・Polypharmacyページは現在作成中です。
+      </div>
         </div>
 
         <div class="update-item">
@@ -487,8 +578,10 @@ a:hover {
 
       </div>
     </div>
+
   </div>
 </section>
+
 
 <section id="about" class="section">
 
@@ -522,7 +615,9 @@ a:hover {
   </p>
 
   <div class="panel">
+
     <h3>このプロジェクトが目指していること</h3>
+
     <ul class="panel-list">
       <li>生活破綻を地域課題として理解する</li>
       <li>フレイルを生活破綻の前駆状態として捉える</li>
@@ -532,9 +627,11 @@ a:hover {
       <li>Social Inclusionを実現する</li>
       <li>生活を続けるためのACP文化を育てる</li>
     </ul>
+
   </div>
 
   <div class="panel">
+
     <h3>事後処理型の現状について詳しく知る</h3>
 
     <p>
@@ -551,9 +648,11 @@ a:hover {
       <a href="急性期医療・救急医療を守るために.html"><strong>急性期医療・救急医療を守るために</strong></a>、
       <a href="Older.html"><strong>かかりつけ医の役割</strong></a>
     </p>
+
   </div>
 
 </section>
+
 
 <section id="structure" class="section">
 
@@ -590,18 +689,39 @@ a:hover {
 
 </section>
 
+
+<!-- ACPportal -->
+
 <div class="acp-hero-link">
+
   <a href="https://frailcareteam.github.io/AdvanceCarePlanning/"
      target="_blank"
      rel="noopener noreferrer">
     ACPportal はこちら
   </a>
+
 </div>
 
+
+<!-- 3つの主要テーマ -->
+
 <div class="concept-links">
-  <a href="frailty.html">フレイルとは</a>
-  <a href="acp.html">ACPとは</a>
+
+  <a href="frailty.html" class="concept-frailty">
+    フレイルとは
+  </a>
+
+  <div class="concept-polypharmacy concept-pending">
+    Polypharmacy
+    <small>準備中</small>
+  </div>
+
+  <a href="acp.html" class="concept-acp">
+    ACPとは
+  </a>
+
 </div>
+
 
 <section id="resources" class="section">
 
@@ -615,66 +735,96 @@ a:hover {
   <div class="resource-grid">
 
     <div class="resource-card">
+
       <h3>退院後地域包括ケア連携事業</h3>
+
       <p>
         入院を契機に顕在化した生活破綻リスクに対し、
         退院直後から生活再建を支援する地域連携モデルです。
       </p>
+
       <a href="退院後地域包括ケア連携事業.html">開く</a>
+
     </div>
 
     <div class="resource-card">
+
       <h3>小樽とACP</h3>
+
       <p>
         小樽の医療構造の変化と、ACP文化の必要性を整理したスライド資料です。
       </p>
+
       <a href="小樽とACP.html">開く</a>
+
     </div>
 
     <div class="resource-card">
+
       <h3>急性期医療・救急医療を守るために</h3>
+
       <p>
         急性期・救急医療が本来の役割を果たすために必要な地域構造と、
         ACP・Accountabilityの重要性を整理した提言です。
       </p>
+
       <a href="急性期医療・救急医療を守るために.html">開く</a>
+
     </div>
 
     <div class="resource-card">
+
       <h3>かかりつけ医の役割</h3>
+
       <p>
         ACCCAに基づく、かかりつけ医の本質的役割を整理した資料です。
       </p>
+
       <a href="Older.html">開く</a>
+
     </div>
 
     <div class="resource-card">
+
       <h3>医療者用ACPシート</h3>
+
       <p>
         医療的価値観や治療方針を、本人・家族と共有するためのシートです。
       </p>
+
       <a href="医療者用.html">開く</a>
+
     </div>
 
     <div class="resource-card">
+
       <h3>意思決定支援（倫理カンファ用）</h3>
+
       <p>
         価値観が揺れる場面で、多職種で最善の方針を検討するための枠組みです。
       </p>
+
       <a href="意思決定支援用.html">開く</a>
+
     </div>
 
     <div class="resource-card">
+
       <h3>フレイル評価ツール</h3>
+
       <p>
         CGA7、CFS、JAGESなどを参考に、
         生活破綻リスクを評価するための資料です。
       </p>
+
       準備中
+
     </div>
 
   </div>
+
 </section>
+
 
 <section id="lectures" class="section">
 
@@ -687,52 +837,70 @@ a:hover {
   <div class="resource-grid">
 
     <div class="resource-card">
+
       <h3>
         生活破綻型救急が示す、地域包括ケアが成立しない社会：
         social inclusion を達成するための前提条件
       </h3>
+
       <p>
         2026年9月6日共生フェスSocial inclusionシンポジウムで使用したスライド資料です。
       </p>
+
       <a href="地域包括ケアが成立しない社会.html">開く</a>
+
     </div>
 
     <div class="resource-card">
+
       <h3>
         生活破綻型救急から紐解く、今求められる医療の形：
         今の社会に足りないものはなにか
       </h3>
+
       <p>
         2026年9月12日北海道看護協会小樽支部後志支部合同会員懇談会で使用したスライド資料です。
       </p>
+
       <a href="今求められる医療の形.html">開く</a>
+
     </div>
 
     <div class="resource-card">
+
       <h3>
         生活破綻型救急から紐解く、真の地域包括ケアについて：
         救急医療が出口とされない社会を目指して
       </h3>
+
       <p>
         2026年9月18日第24回小樽病診連携カンファレンスで使用したスライド資料です。
       </p>
+
       <a href="真の地域包括ケア.html">開く</a>
+
     </div>
 
     <div class="resource-card">
+
       <h3>
         2040年問題を先取りする小樽で顕在化する生活破綻型救急と「生活を守る医療」の重要性<br>
         シンポジウム：このままでは日本の救急医療が持たない！救急車有料化議論のその先へ<br>
         救急医学会総会＠長崎
       </h3>
+
       <p>
         2026年10月28日第54回日本救急医学会総会のシンポジウムで演者として発表したスライド資料です。
       </p>
+
       <a href="生活破綻型救急と生活を守る医療の重要性.html">開く</a>
+
     </div>
 
     <!-- 2026年12月30日追加 -->
+
     <div class="resource-card resource-card-new">
+
       <span class="new-badge">NEW</span>
 
       <h3>
@@ -746,10 +914,15 @@ a:hover {
         フレイル、主体性（Agency）、生活破綻について考えます。
         生活を守るための「予測する・備える・共有する」という考え方を紹介しています。
       </p>
+
       <a href="Health-and-Life-2026.html">開く</a>
+
     </div>
+
   </div>
+
 </section>
+
 
 <section id="acpportal" class="section">
 
@@ -773,7 +946,9 @@ a:hover {
     </a>
 
   </div>
+
 </section>
+
 
 <section id="contact" class="section">
 
@@ -811,7 +986,9 @@ a:hover {
 
 </section>
 
+
 <footer class="site-footer">
+
   <div class="site-footer-inner">
 
     小樽フレイルケアプロジェクト / FrailCareProject<br>
@@ -824,6 +1001,7 @@ a:hover {
     </div>
 
   </div>
+
 </footer>
 
 </body>

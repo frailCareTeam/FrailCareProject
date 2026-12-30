@@ -5,165 +5,212 @@
   <title>ACPとは｜フレイルケアプロジェクト</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <style>
-    /* ★ ヘッダー左側 ACPportal リンク */
+  <meta name="description"
+        content="ACPとは、将来の医療やケアについて本人の価値観を考え、支える人たちと共有するプロセスです。生活を守るために、予測し、備え、共有することの大切さを紹介します。">
+
+<style>
+
+:root {
+  --axis-color: #be5678;
+  --axis-color-dark: #923653;
+  --axis-color-light: #fce8ef;
+  --axis-color-hover: #a94365;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
+  background-color: #f4f7f9;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  font-size: 1.05rem;
+  line-height: 1.9;
+  -webkit-text-size-adjust: 100%;
+}
+
+a {
+  color: var(--axis-color-dark);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--axis-color);
+  outline-offset: 4px;
+}
+
+/* ヘッダー */
+
+.site-header {
+  background: var(--axis-color);
+  color: #fff;
+  padding: 12px 20px;
+}
+
+.site-header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.site-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
 .header-acp-link {
-  margin-left: 26px; /* ← スペースを広げた */
   font-size: 0.9rem;
 }
 
 .header-acp-link a {
-  color: #dfe9f5; /* index.html のナビと同じ色 */
+  color: #fff;
   font-weight: 600;
-  text-decoration: none;
 }
 
 .header-acp-link a:hover {
   text-decoration: underline;
 }
 
-  body {
-    font-family: "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
-    background-color: #f4f7f9;
-    margin: 0;
-    padding: 0;
-    color: #333;
-    font-size: 1.05rem;
-    line-height: 1.9;
-  }
+/* メイン */
 
-  a {
-    color: #0b3c6f;
-    text-decoration: none;
-  }
+.section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
 
-  a:hover {
-    text-decoration: underline;
-  }
+.section h1 {
+  font-size: 1.8rem;
+  color: var(--axis-color-dark);
+  margin-top: 0;
+  margin-bottom: 24px;
+}
 
-  .site-header {
-    background: #0b1f33;
-    color: #fff;
-    padding: 12px 20px;
-  }
+.section h2 {
+  font-size: 1.35rem;
+  color: var(--axis-color-dark);
+  margin-top: 48px;
+  margin-bottom: 18px;
+  border-left: 5px solid var(--axis-color);
+  padding-left: 12px;
+}
 
-  .site-header-inner {
-    max-width: 1100px;
-    margin: 0 auto;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-  }
+.section h3 {
+  font-size: 1.15rem;
+  color: var(--axis-color-dark);
+  margin-top: 30px;
+  margin-bottom: 14px;
+}
 
-  .site-title {
-    font-size: 1.2rem;
-    font-weight: 700;
-  }
+/* パネル */
 
-  .section {
-    max-width: 900px;
-    margin: 0 auto;
-    padding: 40px 20px;
-  }
+.panel {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  padding: 28px 26px;
+  margin-top: 20px;
+}
 
-  .section h1 {
-    font-size: 1.8rem;
-    color: #0b3c6f;
-    margin-bottom: 24px;
-  }
+.panel p {
+  margin-top: 0;
+  margin-bottom: 1.4em;
+}
 
-  .section h2 {
-    font-size: 1.35rem;
-    color: #0b3c6f;
-    margin-top: 48px;
-    margin-bottom: 18px;
-    border-left: 5px solid #0b3c6f;
-    padding-left: 12px;
-  }
+.panel p:last-child {
+  margin-bottom: 0;
+}
 
-  .panel {
-    background: #ffffff;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
-    padding: 28px 26px;
-    margin-top: 20px;
-    font-size: 1.05rem;
-  }
+strong {
+  color: var(--axis-color-dark);
+}
 
-  .panel p {
-    margin-top: 0;
-    margin-bottom: 1.4em;
-  }
+/* 強調パネル */
 
-  .panel h3 {
-    font-size: 1.15rem;
-    color: #0b3c6f;
-    margin-top: 36px;
-    margin-bottom: 14px;
-  }
+.highlight {
+  background: var(--axis-color-light);
+  border-left: 6px solid var(--axis-color);
+  padding: 20px 22px;
+  margin: 24px 0;
+  border-radius: 10px;
+  line-height: 1.9;
+}
 
-  .site-footer {
-    margin-top: 48px;
-    padding: 18px 20px 26px;
-    background: #0b1f33;
-    color: #d0d8e5;
-    font-size: 0.8rem;
-  }
+.highlight p:last-child {
+  margin-bottom: 0;
+}
 
-  .site-footer-inner {
-    max-width: 1100px;
-    margin: 0 auto;
-  }
+/* 3つの柱 */
 
-  @media (max-width: 600px) {
-    body {
-      font-size: 1.12rem;
-      line-height: 2.05;
-    }
+.acp-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0;
+}
 
-    .section {
-      padding: 32px 16px;
-    }
+.acp-step {
+  background: var(--axis-color-light);
+  border-top: 4px solid var(--axis-color);
+  border-radius: 10px;
+  padding: 18px 14px;
+  text-align: center;
+}
 
-    .section h1 {
-      font-size: 1.55rem;
-    }
+.acp-step h3 {
+  margin: 0 0 10px;
+  font-size: 1.1rem;
+}
 
-    .panel {
-      padding: 22px 18px;
-      font-size: 1.12rem;
-    }
+.acp-step p {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  margin: 0;
+}
 
-    .panel h3 {
-      font-size: 1.1rem;
-      margin-top: 32px;
-      margin-bottom: 12px;
-    }
-  }
+/* つなぐ */
 
-  .highlight {
-    background: #fff8e1;
-    border-left: 6px solid #f5b041;
-    padding: 20px 22px;
-    margin-top: 20px;
-    border-radius: 8px;
-    box-shadow: 0 3px 10px rgba(0,0,0,0.06);
-    font-size: 1.05rem;
-    line-height: 1.9;
-  }
+.connect-panel {
+  background: #fff;
+  border: 2px solid var(--axis-color);
+  border-radius: 14px;
+  padding: 30px 26px;
+  margin-top: 24px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+}
 
-  @media (max-width: 600px) {
-    .highlight {
-      padding: 18px 18px;
-      font-size: 1.12rem;
-      line-height: 2.05;
-    }
-  }
+.connect-panel p {
+  margin-top: 0;
+  margin-bottom: 1.3em;
+}
 
-  /* ★ ACPportal リンク（医療者向けページ用） */
+.connect-panel p:last-child {
+  margin-bottom: 0;
+}
+
+.connect-message {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--axis-color-dark);
+  line-height: 1.9;
+}
+
+/* ACPportal */
+
 .acp-portal-box {
-  background: #ffe2cc;
-  border-left: 6px solid #ff9f5a;
+  background: var(--axis-color-light);
+  border-left: 6px solid var(--axis-color);
   padding: 20px 22px;
   margin: 40px 0 20px;
   border-radius: 12px;
@@ -172,37 +219,122 @@
 
 .acp-portal-box p {
   margin: 0 0 12px;
-  color: #5a2a00;
-  line-height: 1.8;
+  color: #5a2a3d;
 }
 
 .acp-portal-box a {
   display: inline-block;
   padding: 8px 14px;
-  background: #0b3c6f;
+  background: var(--axis-color);
   color: #fff;
   border-radius: 6px;
   font-size: 0.9rem;
   font-weight: 700;
-  text-decoration: none;
 }
 
 .acp-portal-box a:hover {
-  background: #092f56;
+  background: var(--axis-color-hover);
+  text-decoration: none;
 }
 
-  </style>
+/* トップへ戻る */
+
+.return-home {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.return-home a {
+  display: inline-block;
+  padding: 10px 18px;
+  background: var(--axis-color-light);
+  color: var(--axis-color-dark);
+  border-radius: 8px;
+}
+
+/* フッター */
+
+.site-footer {
+  margin-top: 48px;
+  padding: 18px 20px 26px;
+  background: var(--axis-color-dark);
+  color: #fff;
+  font-size: 0.8rem;
+}
+
+.site-footer-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* スマートフォン */
+
+@media (max-width: 600px) {
+
+  body {
+    font-size: 1.12rem;
+    line-height: 2.05;
+  }
+
+  .site-header {
+    padding: 12px 16px;
+  }
+
+  .site-title {
+    font-size: 1.1rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .header-acp-link {
+    font-size: 0.85rem;
+  }
+
+  .section {
+    padding: 32px 16px;
+  }
+
+  .section h1 {
+    font-size: 1.55rem;
+  }
+
+  .section h2 {
+    font-size: 1.2rem;
+  }
+
+  .panel {
+    padding: 22px 18px;
+  }
+
+  .acp-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .connect-panel {
+    padding: 22px 18px;
+  }
+
+  .connect-message {
+    font-size: 1.1rem;
+  }
+
+}
+
+</style>
 </head>
 
 <body>
 
-  <!-- ヘッダー -->
 <header class="site-header">
   <div class="site-header-inner">
     <div class="site-title">
       フレイルケアプロジェクト
+
       <span class="header-acp-link">
-        <a href="https://frailcareteam.github.io/AdvanceCarePlanning/" target="_blank" rel="noopener">
+        <a href="https://frailcareteam.github.io/AdvanceCarePlanning/"
+           target="_blank"
+           rel="noopener noreferrer">
           → ACPportalはこちら
         </a>
       </span>
@@ -210,147 +342,480 @@
   </div>
 </header>
 
-  <!-- メイン -->
-  <section class="section">
-    <h1>ACPとは</h1>
+<main class="section">
 
-    <div class="panel">
-      <p>
-        ACP（アドバンス・ケア・プランニング）とは、  
-        将来の医療やケアについて、本人の価値観をもとに考え、  
-        周囲と共有していくプロセスです。
-      </p>
-    </div>
+  <h1>ACPとは</h1>
 
-    <section id="future-care">
-      <h2>将来の医療やケアとは？</h2>
-      <div class="panel">
-        <p>
-          今は当たり前にできていることも、将来も同じように続けられるとは限りません。<br>
-          自分一人でできることは、今後確実に減っていきます。
-        </p>
-        <p>
-          ACPでいう「将来」とは、自分だけでは生活を維持できなくなっていく一連の流れを指しています。
-        </p>
-        <p>
-          今のあなたは特に生活に困ってはいない状態（Robust）ですが、やがては Frailty、そして Disability へと移行していってしまいます。
-          （→ <a href="frailty.html">フレイルとは</a>）
-        </p>
-        <p>
-          そして大切なのは、<br>
-          「そうならないようにすること（フレイルケア）」と、<br>
-          「自分一人で生活できなくなったときに、どんな支え方や暮らし方を望むのかを考えておくこと（ACP）」という、<br>
-          二つの備えが、将来の医療やケアの中心となります。
-        </p>
-      </div>
-    </section>
+  <div class="panel">
 
-    <section id="values">
-      <h2>本人の価値観とは？</h2>
-      <div class="panel">
-        <p>  
-          「本人の価値観」とは、今のあなたが「何を大切に生きているか」という、
-          生活の軸となる部分を指します。
-        </p>
-        <p>
-          この価値観は、いずれは自分一人で生活を維持できなくなったとき、
-          本人の中で十分に判断できない状態になってしまう可能性があります。
-        </p>
-        <p>
-          だからこそ、まだ自分で考え、判断できる今の段階で、
-          「自分は何を大切にしているのか」を言葉にしておくことが重要です。
-        </p>
-        <p>
-          今あなたが大切にしていることを、将来も大切にしていてほしい。
-          そのために、家族やケアマネジャー、医療者など、
-          あなたを支える人たちと価値観を共有しておくことが、
-          将来の医療やケアを考えるうえでの基盤になります。
-        </p>
-      </div>
-    </section>
-
-    <section id="why-now">
-      <h2>なぜ考えておく必要があるの？</h2>
-      <div class="panel">
-        <p>
-          当たり前の生活が送れなくなる時には、自分で判断することも、自分の価値観を伝えることも難しくなる可能性がある。
-          だからこそ、今のあなたが大切にしていることを、前もって言葉にしておく必要があります。
-        </p>
-      </div>
-    </section>
-
-    <section id="acp-common-language">
-      <h2>ACPという共通言語</h2>
-      <div class="panel">
-
-        <h3>● 本人の価値観＝その人の生活</h3>
-        <p>
-          価値観というのは、その人がどんなふうに生きてきたか、
-          何を大切にしてきたかという“生活そのもの”だと考えています。
-        </p>
-        <p>
-          自分の生活を自分で決められなくなるということは、
-          自分の大切にしてきたものも、自分で守れなくなるということです。
-          だからこそ、「生活を失わないこと」は何よりも大事です。
-        </p>
-
-        <h3>● 生活を支える共通言語</h3>
-        <p>
-          時間とともに、生活の中で一人では支えきれない部分が増えていきます。
-          今の社会では、その変化に気づけないまま生活が破綻してしまうことが少なくありません。
-        </p>
-        <p>
-          「どう生きていきたいのか」という共通言語（ACP）があれば、
-          生活が支えにくくなってきた段階でその変化に早く気づき、
-          必要な支援につながり、その結果、自分らしい生活を守ることにつながります。
-        </p>
-
-        <h3>● 生活を守る医療</h3>
-        <p>
-          医療において大切なのは、
-          医学的な知見とその人の価値観を照らし合わせて考えることです。
-        </p>
-        <p>
-          医学的に正しい選択肢があっても、
-          それがその人の生活に合うとは限りません。
-        </p>
-        <p>
-          「病気の治療」と「今の生活を続けられること」は、
-          必ずしも同一直線上にあるとは限りません。
-        </p>
-        <p>
-          だからこそ、医療に何を求めるのか、
-          どんな生活を送り続けたいのかを、
-          ACPという“共通言語”を通じて共有することが大切です。
-        </p>
-
-      </div>
-    </section>
-
-<!-- ★ ACPportal へのリンク（医療者向けページ用） -->
-<div class="acp-portal-box">
-  <p>
-     <strong>ACPportal</strong> では、<br>
-    「自分らしさ」「これからの暮らし」「医療との付き合い方」について、  
-    本人や家族が自分のペースで考えられるように構成されています。
-  </p>
-  <a href="https://frailcareteam.github.io/AdvanceCarePlanning/" target="_blank" rel="noopener">
-    ACPportal はこちら
-  </a>
-</div>
-
-    <p style="text-align:center; margin-top:40px;">
-      <a href="index.html">← トップに戻る</a>
+    <p>
+      ACP（アドバンス・ケア・プランニング）とは、
+      将来の医療やケアについて、本人の価値観をもとに考え、
+      支える人たちと共有していくプロセスです。
     </p>
 
-  </section>
+    <p>
+      <strong>
+        つまり、思いをつなぐことです。
+      </strong>
+    </p>
 
-  <!-- フッター -->
-  <footer class="site-footer">
-    <div class="site-footer-inner">
-      小樽フレイルケアプロジェクト / FrailCareProject
+    <p>
+      今の自分がどのような生活を送り、
+      何を大切にしているのか。
+    </p>
+
+    <p>
+      その思いを、これからの人生と、
+      自分を支える人たちにつないでいくことです。
+    </p>
+
+  </div>
+
+
+  <!-- 今ある生活 -->
+
+  <h2>今ある生活とは</h2>
+
+  <div class="panel">
+
+    <p>
+      私たちは、毎日を当たり前のように過ごしています。
+    </p>
+
+    <p>
+      朝起きて、食事をし、仕事や家事をして、
+      誰かと話し、好きなことを楽しむ。
+    </p>
+
+    <p>
+      しかし、生活とは、
+      単に身の回りのことができることではありません。
+    </p>
+
+    <p>
+      家族との時間。
+      自分の役割や責任。
+      大切な人との関係。
+      楽しみや生きがい。
+    </p>
+
+    <p>
+      そして、自分がこれまで大切にしてきた生き方。
+    </p>
+
+    <p>
+      そうしたものが重なり合って、
+      その人らしい生活がつくられています。
+    </p>
+
+    <p>
+      ただ、自分にとって何が大切なのかを、
+      言葉にすることは簡単ではありません。
+    </p>
+
+    <div class="highlight">
+
+      <p>
+        だからこそ、まずは考えてみませんか。
+      </p>
+
+      <p>
+        <strong>
+          「これだけは守りたい」と思うものは何でしょうか。
+        </strong>
+      </p>
+
+      <p>
+        それが、自分の価値観を知るための
+        大切な入口になります。
+      </p>
+
     </div>
-  </footer>
+
+  </div>
+
+
+  <!-- 生活の変化 -->
+
+  <h2>今ある生活は、いつまでも続くとは限らない</h2>
+
+  <div class="panel">
+
+    <p>
+      私たちは誰もが、
+      年齢とともに体力が変化していくことを知っています。
+    </p>
+
+    <p>
+      しかし、それを自分自身の問題として考えることは、
+      決して簡単ではありません。
+    </p>
+
+    <p>
+      体力のピークを過ぎた私たちは、
+      これから起こり得る生活の変化と、
+      今の自分にできることの両方に
+      目を向ける必要があります。
+    </p>
+
+    <p>
+      年齢を重ねる中で、
+      Frailty（フレイル）という状態になることがあります。
+    </p>
+
+    <p>
+      Frailtyとは、
+      心身の予備能力が低下し、
+      病気やけがなどをきっかけに、
+      それまでの生活を維持できなくなる危険性が高まった状態です。
+    </p>
+
+    <p>
+      病気やけがを治療できても、
+      元の生活に戻れなくなることがあります。
+    </p>
+
+    <p>
+      さらに生活機能が低下すれば、
+      他者の支援なしには生活を続けられなくなる場合もあります。
+    </p>
+
+    <p>
+      そして、生活が大きく変化したときには、
+      自分で考え、選び、希望を伝えることさえ
+      難しくなっているかもしれません。
+    </p>
+
+    <div class="highlight">
+
+      <p>
+        <strong>
+          今ある生活は、決して当たり前ではありません。
+        </strong>
+      </p>
+
+      <p>
+        だからこそ、
+        生活が壊れるまで待ってはいけないのです。
+      </p>
+
+    </div>
+
+    <p>
+      詳しくは、
+      <a href="frailty.html">フレイルとは →</a>
+      をご覧ください。
+    </p>
+
+  </div>
+
+
+  <!-- 大切な生活を守る -->
+
+  <h2>大切な生活を守るために</h2>
+
+  <div class="panel">
+
+    <p>
+      今の生活がいつまでも続くとは限りません。
+    </p>
+
+    <p>
+      しかし、将来の自分が
+      どのような状態になるのかを、
+      正確に知ることはできません。
+    </p>
+
+    <p>
+      だからこそ、大切なのは次の3つです。
+    </p>
+
+    <div class="acp-steps">
+
+      <div class="acp-step">
+        <h3>予測する</h3>
+        <p>
+          これから起こり得る
+          生活の変化を考える。
+        </p>
+      </div>
+
+      <div class="acp-step">
+        <h3>備える</h3>
+        <p>
+          大切な生活を守るために
+          必要な準備をする。
+        </p>
+      </div>
+
+      <div class="acp-step">
+        <h3>共有する</h3>
+        <p>
+          自分の思いや価値観を
+          支える人たちと共有する。
+        </p>
+      </div>
+
+    </div>
+
+    <h3>価値観は、日々の生活の中にある</h3>
+
+    <p>
+      価値観は、必ずしも
+      言葉で説明できるものではありません。
+    </p>
+
+    <p>
+      何を楽しみにしているのか。
+      何を嫌がるのか。
+      どのような時間を大切にしているのか。
+      何を続けようとしているのか。
+    </p>
+
+    <p>
+      そうした日々の生活の中に、
+      その人の価値観が表れています。
+    </p>
+
+    <p>
+      だからこそ、長く関わり、
+      信頼関係を築きながら、
+      その人の思いを理解していくことが大切です。
+    </p>
+
+    <p>
+      本人が言葉にできないことを、
+      周囲が勝手に決めるのではありません。
+    </p>
+
+    <div class="highlight">
+
+      <p>
+        <strong>
+          本人と支える人たちが一緒に、
+          その人の大切なものを見つけ、
+          確かめ、共有していく。
+        </strong>
+      </p>
+
+      <p>
+        それが、生活を守るための準備になります。
+      </p>
+
+    </div>
+
+  </div>
+
+
+  <!-- 医療やケア -->
+
+  <h2>医療やケアを選択するとき</h2>
+
+  <div class="panel">
+
+    <p>
+      病気やけがによって、
+      それまでの生活を続けることが
+      難しくなる場合があります。
+    </p>
+
+    <p>
+      そのとき、医療者は
+      治療によって何ができるのかを説明します。
+    </p>
+
+    <p>
+      しかし重要なのは、
+      病気を治療できるかどうかだけではありません。
+    </p>
+
+    <div class="highlight">
+
+      <p>
+        <strong>
+          その治療によって、
+          本人が大切にしている生活を守れるのか。
+        </strong>
+      </p>
+
+    </div>
+
+    <p>
+      例えば、胃ろうや人工呼吸器、
+      心肺蘇生などについて、
+      本人や支える人たちに
+      希望を尋ねることがあります。
+    </p>
+
+    <p>
+      しかし、医療行為を希望するかどうかを
+      尋ねるだけでは、
+      本人の価値観に基づいた
+      意思決定にはなりません。
+    </p>
+
+    <p>
+      治療によって何が改善するのか。
+      何が改善しないのか。
+      これまでの生活に戻れる見通しはどうなのか。
+      治療によって、どのような負担が生じるのか。
+    </p>
+
+    <p>
+      そうした医学的な見通しと、
+      それが生活に及ぼす影響を十分に説明し、
+      本人や支える人たちが理解したうえで
+      選択することが重要です。
+    </p>
+
+    <p>
+      <strong>
+        医療行為そのものを選ぶのではなく、
+        その医療が本人の大切にしているものを
+        守ることにつながるのかを考える。
+      </strong>
+    </p>
+
+    <p>
+      それが、生活を守る医療における意思決定です。
+    </p>
+
+    <h3>本人が決められなくなったとき</h3>
+
+    <p>
+      病状が進行すると、
+      本人が自分で判断したり、
+      意思を伝えたりすることが
+      難しくなる場合があります。
+    </p>
+
+    <p>
+      本人の思いや希望が十分に共有されていなければ、
+      支える人たちは、
+      本人が何を望んでいたのか分からないまま、
+      重大な判断に向き合うことになります。
+    </p>
+
+    <p>
+      支える人たちには、
+      「何とか生きていてほしい」という
+      願いがあるかもしれません。
+    </p>
+
+    <p>
+      しかし、その願いと、
+      本人が大切にしてきた生活や希望は、
+      必ずしも同じではありません。
+    </p>
+
+    <p>
+      だからこそ、
+      本人が大切にしていたものを踏まえ、
+      支える人たちと医療・ケアチームが
+      一緒に考える必要があります。
+    </p>
+
+    <p>
+      また、本人が支える人たちに
+      何を託したいのか、
+      反対に何を背負わせたくないのかを、
+      あらかじめ共有しておくことも大切です。
+    </p>
+
+  </div>
+
+
+  <!-- つなぐ -->
+
+  <h2>つなぐということ</h2>
+
+  <div class="connect-panel">
+
+    <p>
+      本人が、自分の思いを
+      伝えられなくなったとき。
+    </p>
+
+    <p>
+      支える人は、
+      その人が何を大切に生きてきたのかを
+      語れるでしょうか。
+    </p>
+
+    <p>
+      どう生き、
+      どう過ごしたかったのか。
+    </p>
+
+    <p>
+      <strong>
+        本人の思いを、
+        支える人が自分の言葉で語れること。
+      </strong>
+    </p>
+
+    <p>
+      それは、本人の希望が
+      支える人に伝わり、
+      共有されているということです。
+    </p>
+
+    <p>
+      自分が大切にしてきたものを、
+      残される人たちが
+      背負わずに受け取れるようにすること。
+    </p>
+
+    <p class="connect-message">
+      決断の重荷ではなく、<br>
+      尊厳（その人らしさ）を残すこと。
+    </p>
+
+    <p class="connect-message">
+      それが、「つなぐ」ということです。
+    </p>
+
+  </div>
+
+
+  <!-- ACPportal -->
+
+  <div class="acp-portal-box">
+
+    <p>
+      <strong>ACPportal</strong> では、
+      「自分らしさ」「これからの暮らし」
+      「医療との付き合い方」について、
+      本人や支える人たちが
+      自分のペースで考えられるように構成されています。
+    </p>
+
+    <a href="https://frailcareteam.github.io/AdvanceCarePlanning/"
+       target="_blank"
+       rel="noopener noreferrer">
+      ACPportal はこちら
+    </a>
+
+  </div>
+
+
+  <!-- トップへ戻る -->
+
+  <div class="return-home">
+    <a href="index.html">
+      ← トップに戻る
+    </a>
+  </div>
+
+</main>
+
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    小樽フレイルケアプロジェクト / FrailCareProject
+  </div>
+</footer>
 
 </body>
 </html>
